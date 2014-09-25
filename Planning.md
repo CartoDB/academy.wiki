@@ -3,9 +3,12 @@ Welcome to the academy wiki!
 
 ### Lessons that would be awesome to have
 
-- [ ] One about when to use the different types of wizards
-- [ ] One about basic SQL for filtering data
-- [ ] Finding data, vetting data, giving proper credit, open data licenses, etc.
+- [ ] **Currently in progress:** _cartodb.js from the ground up_ 
+    - [Andy's fork](https://github.com/ohasselblad/academy/tree/master/courses)
+    - [wiki page](https://github.com/CartoDB/academy/wiki/3.-cartodb.js-from-the-ground-up)
+- [ ] One about when to use the different types of wizards (maybe in the course about data?)
+- [ ] One about basic SQL for filtering data 
+- [ ] All about data: Finding data, vetting data, giving proper credit, open data licenses, etc.
 - [ ] "Maps for corporate communication"/"Rapid Map Prototyping"? (Currently sitting in [courses directory](https://github.com/CartoDB/academy/blob/master/courses/03-maps-for-corporate-comunication.md))
 - [ ] Beginner Course, Lesson 4 ends with "You are now ready for Intermediate Mapping" -- Should we make a course like this, or will it be broken up into different pieces? 
 - [ ] Advanced CartoCSS Course?

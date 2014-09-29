@@ -4,7 +4,7 @@ Welcome to the academy wiki!
 ### Lessons that would be awesome to have
 
 - [ ] **Currently in progress:** _cartodb.js from the ground up_ 
-    - [Andy's fork](https://github.com/ohasselblad/academy/tree/master/courses)
+    - [cdbjs_ground_up branch](https://github.com/CartoDB/academy/tree/cdbjs_ground_up/courses)
     - [wiki page](https://github.com/CartoDB/academy/wiki/3.-cartodb.js-from-the-ground-up)
 - [ ] One about when to use the different types of wizards (maybe in the course about data?)
 - [ ] One about basic SQL for filtering data 

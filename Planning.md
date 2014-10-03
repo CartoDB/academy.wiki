@@ -13,3 +13,4 @@ Welcome to the academy wiki!
 - [ ] Beginner Course, Lesson 4 ends with "You are now ready for Intermediate Mapping" -- Should we make a course like this, or will it be broken up into different pieces? 
 - [ ] Advanced CartoCSS Course?
 - [ ] Torque (can multiple lessons be made from this?)
+- [ ] PostGIS in CartoDB

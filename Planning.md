@@ -6,6 +6,7 @@ Welcome to the academy wiki!
 - [ ] **Currently in progress:** _cartodb.js from the ground up_ 
     - [cdbjs_ground_up branch](https://github.com/CartoDB/academy/tree/cdbjs_ground_up/courses)
     - [wiki page](https://github.com/CartoDB/academy/wiki/3.-cartodb.js-from-the-ground-up)
+- [ ] CartoDB for Educators
 - [ ] One about when to use the different types of wizards (maybe in the course about data?)
 - [ ] One about basic SQL for filtering data 
 - [ ] All about data: Finding data, vetting data, giving proper credit, open data licenses, etc.

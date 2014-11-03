@@ -7,7 +7,6 @@ Audience: college instructors
         - Earthquakes
         - [Rocket launches](http://bl.ocks.org/andrewxhill/e19848ddfb0521499f19)
         - Ecology (deforestation)
-        - 
     - Sociological using Twitter data?
     - Battle maps?
     - jatorre's Berlin Wall project?

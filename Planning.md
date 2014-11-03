@@ -1,16 +1,17 @@
 Welcome to the academy wiki!
 
 
-### Lessons that would be awesome to have
+### Lessons that would be awesome to have
 
 - [ ] **Currently in progress:** _cartodb.js from the ground up_ 
     - [cdbjs_ground_up branch](https://github.com/CartoDB/academy/tree/cdbjs_ground_up/courses)
     - [wiki page](https://github.com/CartoDB/academy/wiki/cartodb.js-from-the-ground-up)
-- [ ] CartoDB for Educators
+- [ ] **Currently in progress:** _CartoDB for Educators_
     - Maps in the classroom (Ecology, History, Social Studies, etc.)
     - Election Maps, Historical Battle Maps, sociological data visualizations (Census data)
     - Places to find appropriate data
 - [ ] One about when to use the different types of wizards (maybe in the course about data?)
+- [ ] CartoDB.js Advanced course
 - [ ] One about basic SQL for filtering data 
 - [ ] All about data: Finding data, vetting data, giving proper credit, open data licenses, etc.
 - [ ] "Maps for corporate communication"/"Rapid Map Prototyping"? (Currently sitting in [courses directory](https://github.com/CartoDB/academy/blob/master/courses/03-maps-for-corporate-comunication.md))

@@ -6,10 +6,14 @@ Welcome to the academy wiki!
 - [ ] **Currently in progress:** _cartodb.js from the ground up_ 
     - [cdbjs_ground_up branch](https://github.com/CartoDB/academy/tree/cdbjs_ground_up/courses)
     - [wiki page](https://github.com/CartoDB/academy/wiki/cartodb.js-from-the-ground-up)
-- [ ] **Currently in progress:** _CartoDB for Educators_
+- [ ] CartoDB for Educators
     - Maps in the classroom (Ecology, History, Social Studies, etc.)
     - Election Maps, Historical Battle Maps, sociological data visualizations (Census data)
     - Places to find appropriate data
+- [ ] Data curation
+    - Obtaining Data
+    - Data attribution and licenses
+    - Data formats and tools for dealing with different formats
 - [ ] One about when to use the different types of wizards (maybe in the course about data?)
 - [ ] CartoDB.js Advanced course
 - [ ] One about basic SQL for filtering data 

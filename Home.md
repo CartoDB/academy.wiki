@@ -14,12 +14,14 @@ Do you have ideas on academy lessons? If so, add them to the [planning page](htt
 ### Contributing tips
 + Code snippet highlighting via [Jekyll](http://jekyllrb.com/docs/templates/#code-snippet-highlighting) where `linenos` is optional. `linenos` is kind of annoying as it's implemented because copying and pasting takes the numbers with it.
 
-    {% highlight language_name [linenos] %}
-    code
-    more code
-    even more code
-    lots more code
-    {% endhighlight %}
+```
+{% highlight language_name [linenos] %}
+code
+more code
+even more code
+lots more code
+{% endhighlight %}
+```
 
 + @matallo is the gate keeper for Academy, so ping him when you've done a pull request
 + After the pull request, `master` needs to be merged to `gh-pages` to make site live

@@ -1,4 +1,4 @@
-Welcome to the academy wiki!
+Welcome to the CartoDB Map Academy Wiki!
 
 Do you have ideas on academy lessons? If so, add them to the [planning page](https://github.com/CartoDB/academy/wiki/Planning).
 
@@ -13,16 +13,18 @@ Do you have ideas on academy lessons? If so, add them to the [planning page](htt
 
 ### Contributing tips
 + Code snippet highlighting via [Jekyll](http://jekyllrb.com/docs/templates/#code-snippet-highlighting) where `linenos` is optional. `linenos` is kind of annoying as it's implemented because copying and pasting takes the numbers with it.
+
     {% highlight language_name [linenos] %}
     code
     more code
     even more code
     lots more code
     {% endhighlight %}
+
 + @matallo is the gate keeper for Academy, so ping him when you've done a pull request
-+ After the pull request, master needs to be merged to gh-pages to make site live
++ After the pull request, `master` needs to be merged to `gh-pages` to make site live
 
 ### Videos Details
-+ 1280px x 720px screen resolution
++ 1280px &times; 720px screen resolution
 + [Vimeo's guidelines](https://vimeo.com/help/compression)
 

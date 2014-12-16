@@ -1,6 +1,6 @@
 Welcome to the CartoDB Map Academy Wiki!
 
-Do you have ideas on academy lessons? If so, add them to the [planning page](https://github.com/CartoDB/academy/wiki/Planning).
+Do you have ideas on academy lessons? If so, add them to the [planning page](https://github.com/CartoDB/academy/wiki/Planning) or contact [ohasselblad](https://github.com/ohasselblad).
 
 ### Courses actively being developed
 
@@ -10,6 +10,10 @@ Do you have ideas on academy lessons? If so, add them to the [planning page](htt
 ### Courses that are next up for development 
 1. Data Curation
 1. CartoDB for Educators
+1. The Math of Maps
+    1. Projections (and how to use them in CartoDB)
+    1. Quantification methods, compositing methods
+    1. Quadtrees
 
 ### Contributing tips
 + Code snippet highlighting via [Jekyll](http://jekyllrb.com/docs/templates/#code-snippet-highlighting) where `linenos` is optional. `linenos` is kind of annoying as it's implemented because copying and pasting takes the numbers with it.
@@ -30,3 +34,5 @@ lots more code
 + 1280px &times; 720px screen resolution
 + [Vimeo's guidelines](https://vimeo.com/help/compression)
 
+### Style Guide
+When communicating arbitrary code snippets, write `...code...`?

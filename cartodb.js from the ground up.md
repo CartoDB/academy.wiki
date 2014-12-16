@@ -11,7 +11,7 @@
         + Layer selectors (.show(), .hide())
         + opacity slider
     + combining into a dashboard
-3. [ ] SQL and CartoCSS -- working with earthquake data (from Common Data)
+3. [x] SQL and CartoCSS -- working with earthquake data (from Common Data)
     + Changing CSS
         + Conditional CartoCSS
         + Multiple styles for same elements
@@ -26,7 +26,9 @@
     + expanding on click events -- A button change sql/cartocss statements/feature
     + HTML templates for infowindows, tooltips, etc.
     + UI elements?
-6. [ ] Pulling it all together: Cumulative map?
+6. Leaflet
+7. Pulling in other js libraries
+8. [ ] Pulling it all together: Cumulative map?
 
 
 ## Course 2 (Intermediate)
@@ -43,9 +45,7 @@
     + 
 3. [ ] SQL API
 
-5. [ ] Pulling it all together: Andrew's Drought Map Gist? Have awesome custom map?
-
-6. [ ] Cookbook recipes on creating custom maps for different situations
+4. [ ] Cookbook recipes on creating custom maps for different situations
     + So you want to toggle layers?
     + So you want to have customized query statements triggered via a button?
     + So you want ...

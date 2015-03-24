@@ -5,3 +5,5 @@ All in the editor, but explain in detail:
 + Trails
 + Aggregate functions 
 + linear versus cumulative
+
+How to make 

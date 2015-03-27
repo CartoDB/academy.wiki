@@ -5,6 +5,7 @@ Welcome to the academy wiki!
 
 - [ ] **Currently in progress:** _cartodb.js from the ground up_. [wiki page](https://github.com/CartoDB/academy/wiki/cartodb.js-from-the-ground-up)
     - Torque maps with JavaScript
+    - SQL methods in CartoDB.js
     - Leaflet methods, options (the third argument in createVis and createLayer)
 - [ ] **Currently in progress:** SQL and PostGIS in CartoDB
     - Pending review: [PostGIS in CartoDB](https://github.com/CartoDB/academy/pull/113)

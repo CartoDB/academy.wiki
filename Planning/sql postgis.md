@@ -10,17 +10,38 @@
     + Basic PostGIS functions
     + Using a table of nodes, create a table of edges (lunch locations in williamsburg)
 
-2. [ ] Digging deeper into CartoDB with more advanced SQL and PostGIS
+2. [x] Basic Operations in PostGIS
     + Some PostGIS
         + ST_Buffer 
         + ST_Distance 
         + ST_Intersect 
         + ST_Clip 
-        + ST_MakeLine 
-    + Some SQL
-        + Aggregrate functions and GROUP BY
-        + JOIN
-        + Nested queries, AS
-        + UPDATE, SET, DELETE
+        + ST_MakeLine
 
-3. [ ] Open to suggestions
+3. [ ] 
+    + Aggregrate functions and GROUP BY
+    + Different types of JOINs
+    + Nested queries, AS
+    + UPDATE, SET, DELETE
+
+4. [ ] Open to suggestions
+    + Intersection
+    + Left joins
+    + 
+
+## Course 2 (Intermediate)
+
+1. [ ] indexes how do they work?
+2. [ ] 
+
+## Course 3 (Advanced)
+
+
+## Ideas ready to be sorted
+- what is basic way to use intersection
+- left joins
+- windows, ctes plusses and minusses
+- how to put together a good performing query?
+- indexes how do they work?
+- creating 'calculated columns'
+- creating 'pretty label' columns

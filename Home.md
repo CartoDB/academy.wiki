@@ -5,10 +5,12 @@ Do you have ideas on academy lessons? If so, add them to the [planning page](htt
 ### Courses actively being developed
 
 **Andy**
+
 1. [CartoDB.js from the ground up](https://github.com/CartoDB/academy/wiki/cartodb.js-from-the-ground-up)
 1. [SQL and PostGIS in CartoDB](https://github.com/CartoDB/academy/wiki/sql-postgis)
 
 **Steph**
+
 1. [Academy Lite]() lesson on CartoCSS
 1. Intermediate Map Design
 

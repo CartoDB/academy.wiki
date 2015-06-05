@@ -12,7 +12,7 @@ Do you have ideas on academy lessons? If so, add them to the [planning page](htt
 **Steph**
 
 1. [Academy Lite]() lesson on CartoCSS
-1. Intermediate Map Design
+1. [Intermediate Map Design](https://github.com/CartoDB/academy/wiki/Intermediate-Map-Design)
 
 ### Courses that are next up for development 
 1. Data Curation

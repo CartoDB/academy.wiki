@@ -15,6 +15,8 @@ Do you have ideas on academy lessons? If so, add them to the [planning page](htt
 1. [Intermediate Map Design](https://github.com/CartoDB/academy/wiki/Intermediate-Map-Design)
 
 ### Courses that are next up for development 
+1. How to make this map
+1. Advanced SQL
 1. Data Curation
 1. CartoDB for Educators
 1. The Math of Maps

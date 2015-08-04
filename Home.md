@@ -1,6 +1,6 @@
 Welcome to the CartoDB Map Academy Wiki!
 
-Do you have ideas on academy lessons? If so, add them to the [planning page](https://github.com/CartoDB/academy/wiki/Planning) or contact [ohasselblad](https://github.com/ohasselblad).
+Do you have ideas about adding/improving Map Academy lessons? If so, add them to the [planning page](https://github.com/CartoDB/academy/wiki/Planning) or contact Andy (eschbacher@cartodb.com).
 
 ### Courses actively being developed
 
@@ -8,6 +8,7 @@ Do you have ideas on academy lessons? If so, add them to the [planning page](htt
 
 1. [CartoDB.js from the ground up](https://github.com/CartoDB/academy/wiki/cartodb.js-from-the-ground-up)
 1. [SQL and PostGIS in CartoDB](https://github.com/CartoDB/academy/wiki/sql-postgis)
+1. Simple and Useful SQL in five minutes
 
 **Steph**
 

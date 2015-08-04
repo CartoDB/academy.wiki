@@ -37,8 +37,10 @@ lots more code
 {% endhighlight %}
 ```
 
-+ @matallo is the gate keeper for Academy, so ping him when you've done a pull request
-+ After the pull request, `master` needs to be merged to `gh-pages` to make site live
+#### Pull Requests
+
+1. For lessons, tag Andy (@ohasselblad). For site design, tag Carlos (@matallo).
+2. After the pull request, `master` needs to be merged to `gh-pages` to make site live
 
 ### Videos Details
 + 1280px &times; 720px screen resolution

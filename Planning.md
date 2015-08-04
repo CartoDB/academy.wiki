@@ -24,6 +24,9 @@ Welcome to the academy wiki!
     - Data attribution and licenses
     - Data formats and tools for dealing with different formats
 - [ ] All about data: Finding data, vetting data, giving proper credit, open data licenses, etc.
+- [ ] How to make this map (make popular maps)
+    - square/hex maps
+    - elections are easy
 - [ ] CartoDB.js Advanced course
     - Mixing CartoDB.js with other libraries
     - Advanced SQL integration

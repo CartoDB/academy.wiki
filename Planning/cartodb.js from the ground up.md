@@ -19,7 +19,7 @@
         + [Layer selector example](http://cartodb.github.io/cartodb.js/examples/layer_selector.html)
         + Slider that selects events ([see live example](http://cartodb.github.io/cartodb.js/examples/time_slider.html) or [source code](https://github.com/CartoDB/cartodb.js/blob/develop/examples/time_slider.html))
         + What else?
-4. [ ] Working with torque
+4. [x] Working with torque
     + Basic map
     + Explore methods
 5. [ ] Integration

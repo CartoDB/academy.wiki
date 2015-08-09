@@ -2,7 +2,7 @@
 
 ## Lesson Tree
 
-+ Overview of CartoDB
++ Overview of CartoDB ([wiki](https://github.com/CartoDB/academy/wiki/Overview-of-CartoDB))
     - [x] Introduction Course
     - [ ] Intermediate Skills
         - Changing Basemaps (xyz, etc.)
@@ -11,13 +11,14 @@
         - Customizing Infowindows, tooltips
         - Customizing Legends
         - Quantification Methods
-+ CartoDB.js
-    - [ ] _cartodb.js from the ground up_. [wiki page](https://github.com/CartoDB/academy/wiki/cartodb.js-from-the-ground-up)
+        - Torque
++ CartoDB.js ([wiki](https://github.com/CartoDB/academy/wiki/cartodb.js))
+    - [ ] _cartodb.js from the ground up_
         - [x] Introduction to the library
         - [x] Layer and sublayer methods
         - [x] setSQL and setCartoCSS
         - [x] Torque.js
-        - [x] infowindow/tooltip customization
+        - [ ] infowindow/tooltip customization (in progress -- Andy)
         - [ ] _look through examples pages for another **basic** example_ 
             - sql.execute() and sql.getBounds()
             - Static maps API
@@ -30,7 +31,7 @@
     - [ ] Advanced CartoDB.js
         - [ ] Core API functionality
         - [ ] **Need more ideas**
-+ SQL/PostGIS
++ SQL/PostGIS ([wiki](https://github.com/CartoDB/academy/wiki/sql-postgis))
     - [ ] Introduction
         - [x] Intro to SQL and PostGIS
         - [ ] PostGIS Basics
@@ -47,8 +48,7 @@
     - [ ] Advanced
         - Basic PL/pgSQL functions
         - **Open to suggestions**
-
-+ Design/CartoCSS
++ Design/CartoCSS ([wiki](https://github.com/CartoDB/academy/wiki/Intermediate-Map-Design))
     - [ ] Introduction to Map Design
         - [x] Getting Started with Map Design
         - [ ] Colors. Truth &amp; Insights
@@ -57,10 +57,15 @@
     - [ ] Intermediate Design
         - What kind of map should I make?
         - to be filled in by Steph
-+ Academy Lite - Quick Skills in Five Minutes
+    - [ ] CartoCSS
+        - Introduction to CartoCSS
+        - More advanced selectors, overlapping features, variables, etc.
+        - Torque-flavored CartoCSS
+        - Advanced Labels
++ Academy Lite - Quick Skills in Five Minutes ([wiki](https://github.com/CartoDB/academy/wiki/Academy-Lite))
     - [x] CartoCSS
     - [ ] Essential SQL
-+ Data
++ Data ([wiki](https://github.com/CartoDB/academy/wiki/Data))
     - [ ] Finding and Curating Data
         - Obtaining Data
         - Data attribution and licenses
@@ -70,14 +75,17 @@
     - election maps
     - Social media maps
     - **what else?**
-+ Community-written Lessons
++ Community-written Lessons ([wiki](https://github.com/CartoDB/academy/wiki/Community-Contributions))
     - [ ] Stace Maples' lesson on Odyssey.js
     - [ ] Kurt's QGIS lessons?
-+ CartoDB for Educators
-    - Maps in the classroom (Ecology, History, Social Studies, etc.)
-    - Election Maps, Historical Battle Maps, sociological data visualizations (Census data)
-    - Places to find appropriate data
-+ QGIS <-> CartoDB
++ CartoDB for Educators ([wiki](https://github.com/CartoDB/academy/wiki/CartoDB-for-Educators))
+    - University Level
+        - Maps in the classroom (Ecology, History, Social Studies, etc.)
+        - Election Maps, Historical Battle Maps, sociological data visualizations (Census data)
+        - Places to find appropriate data
+    - High School
+        - Printable lessons that teachers can easily use in the classroom
++ QGIS <-> CartoDB ([wiki](https://github.com/CartoDB/academy/wiki/QGIS-----CartoDB))
 
 ## Lessons from Pre-sales
 

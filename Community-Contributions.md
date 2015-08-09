@@ -1,0 +1,1 @@
+Exemplar contributions from the community, curated within Map Academy

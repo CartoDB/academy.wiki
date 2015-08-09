@@ -22,30 +22,27 @@
 4. [x] Working with torque
     + Basic map
     + Explore methods
-5. [ ] Integration
+5. [ ] Infowindows and hovers in depth
     + expanding on click events -- A button change sql/cartocss statements/feature
     + HTML templates for infowindows, tooltips, etc.
-    + UI elements?
+
+
+
 6. Leaflet
 7. Pulling in other js libraries
 8. [ ] Pulling it all together: Cumulative map?
 
 
 ## Course 2 (Intermediate)
-1. [ ] Basic interactivity (with video)
-    + UI components: tooltips, legends, etc.
-    + Click events, etc.
-    + Filters, etc.
+1. [ ] SQL API
 2. [ ] Pulling in other JS Libraries
-    + D3 with raw data
+    + Charts?
+    + D3 with raw data?
         + http://bost.ocks.org/mike/map/
         + http://bost.ocks.org/mike/simplify/
         + http://chimera.labs.oreilly.com/books/1230000000345/index.html
         + http://blog.cartodb.com/cartodb-makes-d3-maps-a-breeze/
-    + 
-3. [ ] SQL API
-
-4. [ ] Cookbook recipes on creating custom maps for different situations
+3. [ ] Cookbook recipes on creating custom maps for different situations
     + So you want to toggle layers?
     + So you want to have customized query statements triggered via a button?
     + So you want ...

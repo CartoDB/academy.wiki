@@ -38,6 +38,9 @@
 
 ## Course 3 (Advanced)
 
+1. [ ] Writing PL/pgSQL functions
+    + Basic function syntax
+    + Reusing them for later
 
 ## Ideas ready to be sorted
 - what is basic way to use intersection

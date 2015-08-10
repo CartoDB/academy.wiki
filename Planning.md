@@ -55,8 +55,9 @@
         - [ ] Invisible and Visible Data
         - [ ] Placing Your Labels
     - [ ] Intermediate Design
-        - What kind of map should I make?
-        - to be filled in by Steph
+        - [x] What kind of map should I make?
+        - [ ] Color
+        - [ ] Typography
     - [ ] CartoCSS
         - Introduction to CartoCSS
         - More advanced selectors, overlapping features, variables, etc.

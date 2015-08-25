@@ -71,6 +71,7 @@
 + Academy Lite - Quick Skills in Five Minutes ([wiki](https://github.com/CartoDB/academy/wiki/Academy-Lite))
     - [x] CartoCSS
     - [ ] Essential SQL
+    - [ ] How to Normalize your Map's Data
 + Data ([wiki](https://github.com/CartoDB/academy/wiki/Data))
     - [ ] Finding and Curating Data
         - Obtaining Data

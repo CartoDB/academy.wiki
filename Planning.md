@@ -4,6 +4,11 @@
 
 + Overview of CartoDB ([wiki](https://github.com/CartoDB/academy/wiki/Overview-of-CartoDB))
     - [x] Introduction Course
+        - Making your First Map
+        - Your First Choropleth Map
+        - Thematic Maps with Point Data
+        - Animated Maps with Point Data
+        - Multilayer Visualizations
     - [ ] Intermediate Skills
         - Changing Basemaps (xyz, etc.)
         - Overview of CartoCSS

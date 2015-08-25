@@ -39,7 +39,7 @@
 + SQL/PostGIS ([wiki](https://github.com/CartoDB/academy/wiki/sql-postgis))
     - [ ] Introduction
         - [x] Intro to SQL and PostGIS
-        - [ ] PostGIS Basics
+        - [x] PostGIS Basics
         - [x] Joining Tables (tutorial, already written) (**does it cover left joins?**)
         - [ ] Group By, aggregate functions, UPDATE and SET statements
         - [ ] Other projections, ST_Intersection, other useful PostGIS functionality

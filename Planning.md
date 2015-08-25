@@ -71,7 +71,7 @@
         - Obtaining Data
         - Data attribution and licenses
         - Data formats and tools for dealing with different formats
-+ [ ] How to make this map series
++ How to make this map series
     - square/hex maps
     - election maps
     - Social media maps
@@ -79,7 +79,9 @@
 + Community-written Lessons ([wiki](https://github.com/CartoDB/academy/wiki/Community-Contributions))
     - [ ] Stace Maples' lesson on Odyssey.js
     - [ ] Kurt's QGIS lessons?
+    - [ ] Andrew B's intro lesson
 + CartoDB for Educators ([wiki](https://github.com/CartoDB/academy/wiki/CartoDB-for-Educators))
+    - Historical basemaps + data layers and interactivity
     - University Level
         - Maps in the classroom (Ecology, History, Social Studies, etc.)
         - Election Maps, Historical Battle Maps, sociological data visualizations (Census data)
@@ -88,6 +90,6 @@
         - Printable lessons that teachers can easily use in the classroom
 + QGIS <-> CartoDB ([wiki](https://github.com/CartoDB/academy/wiki/QGIS-----CartoDB))
 
-## Lessons from Pre-sales
+## Lessons from solutions team
 
 - [ ] "Maps for corporate communication"/"Rapid Map Prototyping"? (Currently sitting in [courses directory](https://github.com/CartoDB/academy/blob/master/courses/03-maps-for-corporate-comunication.md))

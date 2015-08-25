@@ -78,6 +78,7 @@
         - Data attribution and licenses
         - Data formats and tools for dealing with different formats
 + How to make this map series
+    - [ ] MK's GA Twitter
     - square/hex maps
     - election maps
     - Social media maps

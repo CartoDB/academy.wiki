@@ -26,6 +26,8 @@
     + Nested queries, AS
     + UPDATE, SET, DELETE
 
+4. [ ] Geocoder API Lesson
+    + `UPDATE table set the_geom = cdb_geocoder_blah(...) WHERE awesome_column = 'paris'`
 4. [ ] Open to suggestions
     + Intersection
     + Left joins

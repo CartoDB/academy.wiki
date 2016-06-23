@@ -23,10 +23,6 @@ Do you have ideas about adding/improving Map Academy lessons? If so, add them to
 1. Advanced SQL
 1. Data Curation
 1. CartoDB for Educators
-1. The Math of Maps
-    1. Projections (and how to use them in CartoDB)
-    1. Quantification methods, compositing methods
-    1. Quadtrees
 
 ### Contributing tips
 + Code snippet highlighting via [Jekyll](http://jekyllrb.com/docs/templates/#code-snippet-highlighting) where `linenos` is optional. `linenos` is kind of annoying as it's implemented because copying and pasting takes the numbers with it.

@@ -1,4 +1,4 @@
-Welcome to the CartoDB Map Academy Wiki!
+Welcome to the CARTO Map Academy Wiki!
 
 Do you have ideas about adding/improving Map Academy lessons? If so, add them to the [planning page](https://github.com/CartoDB/academy/wiki/Planning) or contact Andy (eschbacher@cartodb.com).
 
@@ -7,7 +7,7 @@ Do you have ideas about adding/improving Map Academy lessons? If so, add them to
 **Andy**
 
 1. [CartoDB.js from the ground up](https://github.com/CartoDB/academy/wiki/cartodb.js-from-the-ground-up)
-1. [SQL and PostGIS in CartoDB](https://github.com/CartoDB/academy/wiki/sql-postgis)
+1. [SQL and PostGIS in CARTO](https://github.com/CartoDB/academy/wiki/sql-postgis)
 
 **Michelle**
 
@@ -22,7 +22,7 @@ Do you have ideas about adding/improving Map Academy lessons? If so, add them to
 1. How to make this map
 1. Advanced SQL
 1. Data Curation
-1. CartoDB for Educators
+1. CARTO for Educators
 
 ### Contributing tips
 + Code snippet highlighting via [Jekyll](http://jekyllrb.com/docs/templates/#code-snippet-highlighting) where `linenos` is optional. `linenos` is kind of annoying as it's implemented because copying and pasting takes the numbers with it.
